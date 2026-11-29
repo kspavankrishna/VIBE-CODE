@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 225  |  **Source files:** 269  |  **Languages used:** 50 of 50  |  **Lines of code:** 179,993  |  **Span:** 2026-04-03 to 2026-11-28
+**Entries:** 226  |  **Source files:** 271  |  **Languages used:** 50 of 50  |  **Lines of code:** 182,017  |  **Span:** 2026-04-03 to 2026-11-29
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -72,7 +72,7 @@ Canonical order. A language at zero is next in line.
 | 45 | Elm | .elm | 3 |
 | 46 | PureScript | .purs | 3 |
 | 47 | ReScript | .res | 3 |
-| 48 | Tcl | .tcl | 2 |
+| 48 | Tcl | .tcl | 3 |
 | 49 | Haxe | .hx | 2 |
 | 50 | CUDA | .cu | 2 |
 
@@ -85,7 +85,7 @@ Canonical order. A language at zero is next in line.
 | Cost and Quota | 23 |
 | Streaming and Parsing | 22 |
 | Infra and DevOps | 47 |
-| Security and Supply Chain | 28 |
+| Security and Supply Chain | 29 |
 | Evals and Experiments | 13 |
 | Data and Vector | 13 |
 | Edge and Carbon | 10 |
@@ -274,6 +274,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Semver Range Intersector](Semver%20Range%20Intersector/) | Haxe | Infra and DevOps | 2026-10-31 | Intersects npm semver ranges with exact prerelease rules and names the minimal conflicting constraint core |
 | [SLO Burn Rate Rule Generator](SLO%20Burn%20Rate%20Rule%20Generator/) | Tcl | Infra and DevOps | 2026-10-03 | Generates Prometheus burn rate alerts from an SLO spec and rejects tiers whose threshold can never be reached |
 | [SSE Stream Decoder](SSE%20Stream%20Decoder/) | C | Streaming and Parsing | 2026-04-17 | Chunk-safe C decoder for Server-Sent Events with CRLF handling, bounded buffers and Last-Event-ID tracking |
+| [SSH Config Precedence Auditor](SSH%20Config%20Precedence%20Auditor/) | Tcl | Security and Supply Chain | 2026-11-29 | Resolves ssh_config like OpenSSH with line blame, finds dead overrides, ProxyJump loops and risky defaults |
 | [Semantic Pixel Renderer](Semantic%20Pixel%20Renderer/) | JavaScript | LLM and Inference | 2026-04-05 | Deterministic text to canvas pixel art in the browser via semantic hashing, no API key and no network |
 | [Sequential Eval Quorum](Sequential%20Eval%20Quorum/) | Elixir | Evals and Experiments | 2026-06-17 | Sequential eval gate in Elixir that dedupes streamed canary evidence and returns promote or rollback |
 | [Smart Doc Chunker](Smart%20Doc%20Chunker/) | Bash | Data and Vector | 2026-04-05 | Bash chunker that splits .txt/.md/.log files into token bounded chunks and emits a manifest.json |
