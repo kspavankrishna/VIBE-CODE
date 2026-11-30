@@ -1,0 +1,111 @@
+# Recorded exchanges replayed by HttpCacheFreshnessSimulator.
+# '>' is the storing request, '<' the response, '>>' headers of a later request.
+# Exchanges are separated by a line of ===.
+
+name: catalog API behind a CDN
+cache: shared
+targets: CDN-Cache-Control
+response-time: +1
+> GET /api/catalog
+> Accept: application/json
+< HTTP/1.1 200 OK
+< Date: Mon, 30 Nov 2026 10:00:00 GMT
+< Cache-Control: no-store
+< CDN-Cache-Control: max-age=60, stale-while-revalidate=30, stale-if-error=600
+< ETag: "v42"
+< Vary: Accept-Encoding
+expect: storable=yes
+expect: policy=CDN-Cache-Control
+expect: lifetime=60
+expect: 58=fresh
+expect: 59=stale-while-revalidate
+expect: 89=revalidate
+expect: 89/error=serve-stale
+expect: 700/error=error
+
+===
+
+name: s-maxage silently blocks stale-while-revalidate
+> GET /pricing
+< 200
+< Date: Mon, 30 Nov 2026 10:00:00 GMT
+< Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=60
+< Last-Modified: Sun, 29 Nov 2026 10:00:00 GMT
+expect: source=s-maxage
+expect: lifetime=5m
+expect: 299=fresh
+expect: 300=revalidate
+
+===
+
+name: same response on a CDN that applies stale-while-revalidate anyway
+profile: cdn
+> GET /pricing
+< 200
+< Date: Mon, 30 Nov 2026 10:00:00 GMT
+< Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=60
+< Last-Modified: Sun, 29 Nov 2026 10:00:00 GMT
+expect: 300=stale-while-revalidate
+expect: 360=revalidate
+
+===
+
+name: account page cached together with its session cookie
+> GET /account
+< 200
+< Date: Mon, 30 Nov 2026 10:00:00 GMT
+< Cache-Control: public, max-age=120
+< Set-Cookie: session=placeholder; HttpOnly; Secure
+expect: storable=yes
+expect: 0=fresh
+
+===
+
+name: authorized request with max-age only
+> GET /me
+> Authorization: Bearer example
+< 200
+< Date: Mon, 30 Nov 2026 10:00:00 GMT
+< Cache-Control: max-age=60
+expect: storable=no
+expect: 10=not-stored
+
+===
+
+name: typo in s-maxage plus Expires 0
+> GET /feed.xml
+< 200
+< Date: Mon, 30 Nov 2026 10:00:00 GMT
+< Cache-Control: s-max-age=600
+< Expires: 0
+expect: storable=yes
+expect: source=invalid
+expect: 0=refetch
+
+===
+
+name: uppercase key makes the targeted field invalid
+targets: CDN-Cache-Control
+> GET /assets/app.js
+< 200
+< Date: Mon, 30 Nov 2026 10:00:00 GMT
+< Cache-Control: max-age=10
+< CDN-Cache-Control: Max-Age=600
+expect: policy=cache-control
+expect: lifetime=10
+
+===
+
+name: browser reload of a heuristically cached page
+cache: private
+request-time: -2
+response-time: +1
+> GET /docs/guide.html
+< 200
+< Date: Mon, 30 Nov 2026 10:00:00 GMT
+< Age: 100
+< Last-Modified: Fri, 20 Nov 2026 10:00:00 GMT
+>> Cache-Control: max-age=0
+expect: source=heuristic
+expect: lifetime=1d
+expect: 60=revalidate

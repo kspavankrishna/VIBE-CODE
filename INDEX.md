@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 226  |  **Source files:** 271  |  **Languages used:** 50 of 50  |  **Lines of code:** 182,017  |  **Span:** 2026-04-03 to 2026-11-29
+**Entries:** 227  |  **Source files:** 272  |  **Languages used:** 50 of 50  |  **Lines of code:** 183,781  |  **Span:** 2026-04-03 to 2026-11-30
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -73,7 +73,7 @@ Canonical order. A language at zero is next in line.
 | 46 | PureScript | .purs | 3 |
 | 47 | ReScript | .res | 3 |
 | 48 | Tcl | .tcl | 3 |
-| 49 | Haxe | .hx | 2 |
+| 49 | Haxe | .hx | 3 |
 | 50 | CUDA | .cu | 2 |
 
 ## Topics
@@ -88,7 +88,7 @@ Canonical order. A language at zero is next in line.
 | Security and Supply Chain | 29 |
 | Evals and Experiments | 13 |
 | Data and Vector | 13 |
-| Edge and Carbon | 10 |
+| Edge and Carbon | 11 |
 
 ## All entries
 
@@ -181,6 +181,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Gradle Verification Drift Gate](Gradle%20Verification%20Drift%20Gate/) | Groovy | Security and Supply Chain | 2026-09-22 | Diffs Gradle verification-metadata.xml files and fails CI on weakened trust, changed hashes or coverage gaps |
 | [Hourly Energy Matching Ledger](Hourly%20Energy%20Matching%20Ledger/) | Clojure | Edge and Carbon | 2026-10-07 | Exact max flow hourly 24/7 clean energy matching of certificates to load, with the annual claim gap priced |
 | [HTML Prompt Injection Firewall](HTML%20Prompt%20Injection%20Firewall/) | PHP | Security and Supply Chain | 2026-04-27 | Single file PHP firewall that extracts LLM safe text from untrusted HTML and scores it for prompt injection |
+| [HTTP Cache Freshness Simulator](HTTP%20Cache%20Freshness%20Simulator/) | Haxe | Edge and Carbon | 2026-11-30 | Replays RFC 9111 and CDN-Cache-Control decisions per second and flags cache headers that leak or do nothing |
 | [Hybrid Inference Router](Hybrid%20Inference%20Router/) | Swift | LLM and Inference | 2026-04-23 | Swift actor that routes each inference request local or remote from live latency, cost, battery and privacy signals, with deadline aware hedging |
 | [Hybrid Logical Clock](Hybrid%20Logical%20Clock/) | Gleam | Infra and DevOps | 2026-10-11 | Drift bounded hybrid logical clock with restart recovery, sortable wire format and a convergent LWW map |
 | [Incremental JSON Boundary Tracker](Incremental%20JSON%20Boundary%20Tracker/) | Python | Streaming and Parsing | 2026-04-10 | Character level state machine that detects when the first complete JSON value has arrived in an LLM token stream |
