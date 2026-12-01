@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 227  |  **Source files:** 272  |  **Languages used:** 50 of 50  |  **Lines of code:** 183,781  |  **Span:** 2026-04-03 to 2026-11-30
+**Entries:** 228  |  **Source files:** 273  |  **Languages used:** 50 of 50  |  **Lines of code:** 185,036  |  **Span:** 2026-04-03 to 2026-12-01
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -74,14 +74,14 @@ Canonical order. A language at zero is next in line.
 | 47 | ReScript | .res | 3 |
 | 48 | Tcl | .tcl | 3 |
 | 49 | Haxe | .hx | 3 |
-| 50 | CUDA | .cu | 2 |
+| 50 | CUDA | .cu | 3 |
 
 ## Topics
 
 | Topic | Entries |
 |---|---:|
 | MCP and Agent Tooling | 37 |
-| LLM and Inference | 28 |
+| LLM and Inference | 29 |
 | Cost and Quota | 23 |
 | Streaming and Parsing | 22 |
 | Infra and DevOps | 47 |
@@ -173,6 +173,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Experiment Split Provenance](Experiment%20Split%20Provenance/) | R | Evals and Experiments | 2026-07-26 | Base R audit that catches id, group and temporal leakage across ML dataset splits and reports it as CSV plus SARIF |
 | [Flake Lock Supply Chain Gate](Flake%20Lock%20Supply%20Chain%20Gate/) | Nix | Security and Supply Chain | 2026-08-04 | Pure Nix expression that audits flake.lock for supply chain risk and gates CI with SARIF output |
 | [Flame Graph Regression Attributor](Flame%20Graph%20Regression%20Attributor/) | D | Infra and DevOps | 2026-11-12 | Diffs folded stack profiles into exact call path culprits with FDR tested deltas and a CI gate |
+| [FP8 Scale Calibrator](FP8%20Scale%20Calibrator/) | CUDA | LLM and Inference | 2026-12-01 | Exact FP8 scale calibrator: replays delayed scaling, counts saturation, bit identical on GPU and CPU |
 | [Fused Logits Sampler](Fused%20Logits%20Sampler/) | CUDA | LLM and Inference | 2026-10-05 | Single kernel batch invariant sampler: grammar mask, top-k, top-p, min-p and Philox draws with status codes |
 | [GPU Lease Broker](GPU%20Lease%20Broker/) | C | Infra and DevOps | 2026-04-17 | TTL based GPU leases using atomic mkdir locks, with auto renewal, stale reaping and CUDA_VISIBLE_DEVICES |
 | [GPU Spot Checkpoint Planner](GPU%20Spot%20Checkpoint%20Planner/) | C++ | Infra and DevOps | 2026-08-18 | Plans GPU spot placement and checkpoint intervals from eviction risk, SLO, budget and carbon |
