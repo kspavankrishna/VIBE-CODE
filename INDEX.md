@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 228  |  **Source files:** 273  |  **Languages used:** 50 of 50  |  **Lines of code:** 185,036  |  **Span:** 2026-04-03 to 2026-12-01
+**Entries:** 229  |  **Source files:** 275  |  **Languages used:** 50 of 50  |  **Lines of code:** 186,610  |  **Span:** 2026-04-03 to 2026-12-02
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -49,7 +49,7 @@ Canonical order. A language at zero is next in line.
 | 22 | R | .R | 4 |
 | 23 | Julia | .jl | 6 |
 | 24 | Nix | .nix | 4 |
-| 25 | Erlang | .erl | 3 |
+| 25 | Erlang | .erl | 4 |
 | 26 | Clojure | .clj | 3 |
 | 27 | F# | .fs | 3 |
 | 28 | Nim | .nim | 3 |
@@ -80,7 +80,7 @@ Canonical order. A language at zero is next in line.
 
 | Topic | Entries |
 |---|---:|
-| MCP and Agent Tooling | 37 |
+| MCP and Agent Tooling | 38 |
 | LLM and Inference | 29 |
 | Cost and Quota | 23 |
 | Streaming and Parsing | 22 |
@@ -119,6 +119,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Agent Run Lease Table](Agent%20Run%20Lease%20Table/) | Rust | Infra and DevOps | 2026-05-15 | Single file Rust lease table with TTL leases, heartbeat renewal and fencing tokens, backed by one file |
 | [Agent Run Provenance Gate](Agent%20Run%20Provenance%20Gate/) | Rust | MCP and Agent Tooling | 2026-08-08 | Audits JSON/JSONL AI agent traces for replayable provenance and fails CI when run ids, model pins, hashes, tool digests or approvals are missing |
 | [Agent Run SLO Governor](Agent%20Run%20SLO%20Governor/) | TypeScript | Evals and Experiments | 2026-05-28 | Gates AI agent canary rollouts on paired bootstrap intervals for p95 latency, cost, error and quality |
+| [Agent Saga Compensator](Agent%20Saga%20Compensator/) | Erlang | MCP and Agent Tooling | 2026-12-02 | Undoes half finished agent side effects in reverse with a crash safe journal and in doubt handling |
 | [Agent Sandbox Fence](Agent%20Sandbox%20Fence/) | PowerShell | Security and Supply Chain | 2026-09-24 | Runs an AI coding agent in a Windows Job Object with hard memory limits and an allowlist only egress proxy |
 | [Agent Spend Governor](Agent%20Spend%20Governor/) | Solidity | Cost and Quota | 2026-09-26 | Solidity contract that caps an AI agent wallet to a rolling budget, a per call limit and an allowlist |
 | [Agent Stream Budget](Agent%20Stream%20Budget/) | Zig | MCP and Agent Tooling | 2026-07-16 | Zig CLI that reads JSONL LLM and agent traces, groups by session, and fails CI on token, cost, latency, stall or egress breaches |
