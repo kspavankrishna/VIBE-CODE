@@ -1,0 +1,21 @@
+;; Two hour checkout traffic shape: quiet morning, a flash sale at 20 minutes,
+;; a noisy plateau and a slow evening decline. CPU values are cores, so 1.5
+;; means 1500m across the whole Deployment. Queue depth is a plain count.
+{:duration-seconds 7200
+ :initial-replicas 3
+ :seed 11
+ :metric-noise 0.12
+ :metric-lag-seconds 30
+ :flap-window-seconds 600
+ :serving :cpu
+ :controller {:sync-period-seconds 15
+              :tolerance 0.1
+              :downscale-stabilization-seconds 300}
+ :pod {:requests {:cpu "500m"}
+       :startup {:cpu "900m"}
+       :capacity "850m"
+       :pending-seconds 20
+       :ready-seconds 45
+       :metric-delay-seconds 30}
+ :load {:cpu [[0 1.2] [1200 1.2] [1260 7.5] [3000 7.5] [3300 4.0] [5400 4.0] [7200 1.5]]
+        :checkout_queue_depth [[0 40] [1200 40] [1260 420] [2400 300] [3300 120] [7200 40]]}}

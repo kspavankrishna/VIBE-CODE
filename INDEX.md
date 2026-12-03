@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 229  |  **Source files:** 275  |  **Languages used:** 50 of 50  |  **Lines of code:** 186,610  |  **Span:** 2026-04-03 to 2026-12-02
+**Entries:** 230  |  **Source files:** 277  |  **Languages used:** 50 of 50  |  **Lines of code:** 187,806  |  **Span:** 2026-04-03 to 2026-12-03
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -50,7 +50,7 @@ Canonical order. A language at zero is next in line.
 | 23 | Julia | .jl | 6 |
 | 24 | Nix | .nix | 4 |
 | 25 | Erlang | .erl | 4 |
-| 26 | Clojure | .clj | 3 |
+| 26 | Clojure | .clj | 4 |
 | 27 | F# | .fs | 3 |
 | 28 | Nim | .nim | 3 |
 | 29 | Crystal | .cr | 3 |
@@ -84,7 +84,7 @@ Canonical order. A language at zero is next in line.
 | LLM and Inference | 29 |
 | Cost and Quota | 23 |
 | Streaming and Parsing | 22 |
-| Infra and DevOps | 47 |
+| Infra and DevOps | 48 |
 | Security and Supply Chain | 29 |
 | Evals and Experiments | 13 |
 | Data and Vector | 13 |
@@ -182,6 +182,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Gradient Concurrency Limiter](Gradient%20Concurrency%20Limiter/) | Lua | LLM and Inference | 2026-09-10 | Adaptive gradient-based concurrency limiter in Lua for OpenResty LLM inference gateways, no dependencies |
 | [Gradle Verification Drift Gate](Gradle%20Verification%20Drift%20Gate/) | Groovy | Security and Supply Chain | 2026-09-22 | Diffs Gradle verification-metadata.xml files and fails CI on weakened trust, changed hashes or coverage gaps |
 | [Hourly Energy Matching Ledger](Hourly%20Energy%20Matching%20Ledger/) | Clojure | Edge and Carbon | 2026-10-07 | Exact max flow hourly 24/7 clean energy matching of certificates to load, with the annual claim gap priced |
+| [HPA Behavior Simulator](HPA%20Behavior%20Simulator/) | Clojure | Infra and DevOps | 2026-12-03 | Replays real Kubernetes HPA math on your traffic to catch flapping, slow scale up and waste before deploy |
 | [HTML Prompt Injection Firewall](HTML%20Prompt%20Injection%20Firewall/) | PHP | Security and Supply Chain | 2026-04-27 | Single file PHP firewall that extracts LLM safe text from untrusted HTML and scores it for prompt injection |
 | [HTTP Cache Freshness Simulator](HTTP%20Cache%20Freshness%20Simulator/) | Haxe | Edge and Carbon | 2026-11-30 | Replays RFC 9111 and CDN-Cache-Control decisions per second and flags cache headers that leak or do nothing |
 | [Hybrid Inference Router](Hybrid%20Inference%20Router/) | Swift | LLM and Inference | 2026-04-23 | Swift actor that routes each inference request local or remote from live latency, cost, battery and privacy signals, with deadline aware hedging |
