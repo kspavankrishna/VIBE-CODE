@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 230  |  **Source files:** 277  |  **Languages used:** 50 of 50  |  **Lines of code:** 187,806  |  **Span:** 2026-04-03 to 2026-12-03
+**Entries:** 231  |  **Source files:** 278  |  **Languages used:** 50 of 50  |  **Lines of code:** 189,020  |  **Span:** 2026-04-03 to 2026-12-04
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -51,7 +51,7 @@ Canonical order. A language at zero is next in line.
 | 24 | Nix | .nix | 4 |
 | 25 | Erlang | .erl | 4 |
 | 26 | Clojure | .clj | 4 |
-| 27 | F# | .fs | 3 |
+| 27 | F# | .fs | 4 |
 | 28 | Nim | .nim | 3 |
 | 29 | Crystal | .cr | 3 |
 | 30 | Gleam | .gleam | 3 |
@@ -83,7 +83,7 @@ Canonical order. A language at zero is next in line.
 | MCP and Agent Tooling | 38 |
 | LLM and Inference | 29 |
 | Cost and Quota | 23 |
-| Streaming and Parsing | 22 |
+| Streaming and Parsing | 23 |
 | Infra and DevOps | 48 |
 | Security and Supply Chain | 29 |
 | Evals and Experiments | 13 |
@@ -169,6 +169,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Eval Holdout Firewall](Eval%20Holdout%20Firewall/) | OCaml | Evals and Experiments | 2026-07-07 | OCaml CLI that fingerprints eval holdouts with bottom-k MinHash and blocks contaminated candidate data in CI |
 | [Eval Leakage Sentinel](Eval%20Leakage%20Sentinel/) | Scala and R | Evals and Experiments | 2026-04-30 | Scans training and eval data for benchmark leakage using Jaccard shingles in R and MinHash LSH in Scala |
 | [Eval Power Drift](Eval%20Power%20Drift/) | R | Evals and Experiments | 2026-05-24 | Welch t-test and power gate for AI eval CSVs that flags underpowered wins and hidden cost drift |
+| [Event Time Watermark Planner](Event%20Time%20Watermark%20Planner/) | F# | Streaming and Parsing | 2026-12-04 | Replays recorded events to pick the watermark bound, allowed lateness and idle timeout for your targets |
 | [Evidence Pack Planner](Evidence%20Pack%20Planner/) | TypeScript | Data and Vector | 2026-05-14 | Packs retrieval hits into a token budgeted evidence set with dedup, source diversity and injection filtering |
 | [Experiment Evidence Ledger](Experiment%20Evidence%20Ledger/) | Julia | Evals and Experiments | 2026-05-25 | Hashes a run directory into one SHA-256 evidence root so CI can prove experiment artifacts never drifted |
 | [Experiment Split Provenance](Experiment%20Split%20Provenance/) | R | Evals and Experiments | 2026-07-26 | Base R audit that catches id, group and temporal leakage across ML dataset splits and reports it as CSV plus SARIF |
