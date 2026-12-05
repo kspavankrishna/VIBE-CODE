@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 231  |  **Source files:** 278  |  **Languages used:** 50 of 50  |  **Lines of code:** 189,020  |  **Span:** 2026-04-03 to 2026-12-04
+**Entries:** 232  |  **Source files:** 279  |  **Languages used:** 50 of 50  |  **Lines of code:** 190,016  |  **Span:** 2026-04-03 to 2026-12-05
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -52,7 +52,7 @@ Canonical order. A language at zero is next in line.
 | 25 | Erlang | .erl | 4 |
 | 26 | Clojure | .clj | 4 |
 | 27 | F# | .fs | 4 |
-| 28 | Nim | .nim | 3 |
+| 28 | Nim | .nim | 4 |
 | 29 | Crystal | .cr | 3 |
 | 30 | Gleam | .gleam | 3 |
 | 31 | Mojo | .mojo | 3 |
@@ -84,7 +84,7 @@ Canonical order. A language at zero is next in line.
 | LLM and Inference | 29 |
 | Cost and Quota | 23 |
 | Streaming and Parsing | 23 |
-| Infra and DevOps | 48 |
+| Infra and DevOps | 49 |
 | Security and Supply Chain | 29 |
 | Evals and Experiments | 13 |
 | Data and Vector | 13 |
@@ -140,6 +140,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Carbon Credit Retirement Registry](Carbon%20Credit%20Retirement%20Registry/) | Solidity | Edge and Carbon | 2026-10-23 | Solidity registry that retires carbon credits into receipts naming exact serials, with EIP-712 gasless retire |
 | [Cardinality Circuit Ledger](Cardinality%20Circuit%20Ledger/) | Zig | Infra and DevOps | 2026-06-28 | Zig cardinality circuit breaker that caps distinct metric label values per window and buckets the overflow |
 | [Causal Release Guard](Causal%20Release%20Guard/) | Julia | Evals and Experiments | 2026-07-07 | Stratified bootstrap canary analysis in Julia that returns a ship, hold or block release decision |
+| [CIDR Allocation Planner](CIDR%20Allocation%20Planner/) | Nim | Infra and DevOps | 2026-12-05 | Audits IPv4 and IPv6 address plans for overlapping CIDRs and carves new subnets by best fit, never moving one |
 | [Codeowners Shadow Auditor](Codeowners%20Shadow%20Auditor/) | PureScript | Security and Supply Chain | 2026-10-28 | Proves which CODEOWNERS rules never fire, which drop owners and which files end up unowned |
 | [Complexity Regression Sentinel](Complexity%20Regression%20Sentinel/) | Rust | Infra and DevOps | 2026-08-28 | Rust CLI that diffs per function loop nesting between git refs and fails CI on O(n^2) regressions |
 | [Composer Risk Ledger](Composer%20Risk%20Ledger/) | PHP | Security and Supply Chain | 2026-07-16 | Scores composer.lock supply chain risk offline and gates CI with JSON, Markdown or SARIF output |
