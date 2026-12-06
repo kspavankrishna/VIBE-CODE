@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 232  |  **Source files:** 279  |  **Languages used:** 50 of 50  |  **Lines of code:** 190,016  |  **Span:** 2026-04-03 to 2026-12-05
+**Entries:** 233  |  **Source files:** 280  |  **Languages used:** 50 of 50  |  **Lines of code:** 191,005  |  **Span:** 2026-04-03 to 2026-12-06
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -53,7 +53,7 @@ Canonical order. A language at zero is next in line.
 | 26 | Clojure | .clj | 4 |
 | 27 | F# | .fs | 4 |
 | 28 | Nim | .nim | 4 |
-| 29 | Crystal | .cr | 3 |
+| 29 | Crystal | .cr | 4 |
 | 30 | Gleam | .gleam | 3 |
 | 31 | Mojo | .mojo | 3 |
 | 32 | Odin | .odin | 3 |
@@ -84,7 +84,7 @@ Canonical order. A language at zero is next in line.
 | LLM and Inference | 29 |
 | Cost and Quota | 23 |
 | Streaming and Parsing | 23 |
-| Infra and DevOps | 49 |
+| Infra and DevOps | 50 |
 | Security and Supply Chain | 29 |
 | Evals and Experiments | 13 |
 | Data and Vector | 13 |
@@ -155,6 +155,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Data Residency Route Planner](Data%20Residency%20Route%20Planner/) | Python | LLM and Inference | 2026-05-29 | Routes LLM inference to compliant endpoints, enforcing data residency and retention before cost scoring |
 | [Deadline Timing Wheel](Deadline%20Timing%20Wheel/) | Odin | Infra and DevOps | 2026-11-10 | O(1) hierarchical timing wheel for stream deadlines and idle timeouts with fuzzed model checking |
 | [Deterministic Gradient Reduction](Deterministic%20Gradient%20Reduction/) | Fortran | Infra and DevOps | 2026-09-27 | OpenMP tree reduction that sums gradients bit-identically across thread counts with double-double precision |
+| [Disk Fill ETA Forecaster](Disk%20Fill%20ETA%20Forecaster/) | Crystal | Infra and DevOps | 2026-12-06 | Crystal CLI forecasting disk and inode full ETAs through log rotation sawtooth, glitches and runaway writes |
 | [Dockerfile Cache Auditor](Dockerfile%20Cache%20Auditor/) | PureScript | Infra and DevOps | 2026-10-01 | Audits Dockerfiles for cache busting mistakes and predicts which layers rebuild after a change |
 | [Dotenv Drift Auditor](Dotenv%20Drift%20Auditor/) | Nim | Infra and DevOps | 2026-11-06 | Lints dotenv files, diffs them against the example and cross checks keys with code, never printing values |
 | [Dynamic Token Prioritizer](Dynamic%20Token%20Prioritizer/) | Python | LLM and Inference | 2026-04-06 | Ranks LLM tokens by rarity, position and semantic score so context overflow drops filler instead of the tail |
