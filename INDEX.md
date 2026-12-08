@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 234  |  **Source files:** 282  |  **Languages used:** 50 of 50  |  **Lines of code:** 192,790  |  **Span:** 2026-04-03 to 2026-12-07
+**Entries:** 235  |  **Source files:** 283  |  **Languages used:** 50 of 50  |  **Lines of code:** 193,769  |  **Span:** 2026-04-03 to 2026-12-08
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -55,7 +55,7 @@ Canonical order. A language at zero is next in line.
 | 28 | Nim | .nim | 4 |
 | 29 | Crystal | .cr | 4 |
 | 30 | Gleam | .gleam | 4 |
-| 31 | Mojo | .mojo | 3 |
+| 31 | Mojo | .mojo | 4 |
 | 32 | Odin | .odin | 3 |
 | 33 | V | .v | 3 |
 | 34 | D | .d | 3 |
@@ -87,7 +87,7 @@ Canonical order. A language at zero is next in line.
 | Infra and DevOps | 51 |
 | Security and Supply Chain | 29 |
 | Evals and Experiments | 13 |
-| Data and Vector | 13 |
+| Data and Vector | 14 |
 | Edge and Carbon | 11 |
 
 ## All entries
@@ -221,6 +221,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Lockfile Tamper Gate](Lockfile%20Tamper%20Gate/) | Nim | Security and Supply Chain | 2026-10-09 | Offline npm lockfile checker that catches swapped tarballs, rogue hosts, bad hashes and diff tampering |
 | [Log Template Miner](Log%20Template%20Miner/) | F# | Infra and DevOps | 2026-10-08 | Drain style F# log miner with bounded memory, JSON and stack trace handling and a CI drift gate |
 | [LSM Compaction Planner](LSM%20Compaction%20Planner/) | Gleam | Infra and DevOps | 2026-11-08 | Pure LSM compaction picker: L0 closure, min overlap seeds, budgets, tombstone drops and a safe commit check |
+| [Matryoshka Dimension Planner](Matryoshka%20Dimension%20Planner/) | Mojo | Data and Vector | 2026-12-08 | Picks embedding prefix length and float32, int8 or binary storage from tie aware recall with a 95% bound |
 | [MCP Call Coalescer](MCP%20Call%20Coalescer/) | Java | MCP and Agent Tooling | 2026-04-14 | Java request coalescer with TTL cache that collapses duplicate concurrent MCP tool calls into one upstream call per key |
 | [MCP Concurrency Governor](MCP%20Concurrency%20Governor/) | Elixir | MCP and Agent Tooling | 2026-04-29 | OTP GenServer that caps per-tool concurrency with session round-robin queues, TTL deadlines and lease-based cleanup |
 | [MCP Egress Boundary](MCP%20Egress%20Boundary/) | Nix | MCP and Agent Tooling | 2026-05-27 | An MCP server needs one token, one repository checkout and one API destination |
