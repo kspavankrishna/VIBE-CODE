@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 235  |  **Source files:** 283  |  **Languages used:** 50 of 50  |  **Lines of code:** 193,769  |  **Span:** 2026-04-03 to 2026-12-08
+**Entries:** 236  |  **Source files:** 285  |  **Languages used:** 50 of 50  |  **Lines of code:** 195,944  |  **Span:** 2026-04-03 to 2026-12-09
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -56,7 +56,7 @@ Canonical order. A language at zero is next in line.
 | 29 | Crystal | .cr | 4 |
 | 30 | Gleam | .gleam | 4 |
 | 31 | Mojo | .mojo | 4 |
-| 32 | Odin | .odin | 3 |
+| 32 | Odin | .odin | 4 |
 | 33 | V | .v | 3 |
 | 34 | D | .d | 3 |
 | 35 | Perl | .pl | 3 |
@@ -85,7 +85,7 @@ Canonical order. A language at zero is next in line.
 | Cost and Quota | 23 |
 | Streaming and Parsing | 23 |
 | Infra and DevOps | 51 |
-| Security and Supply Chain | 29 |
+| Security and Supply Chain | 30 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
 | Edge and Carbon | 11 |
@@ -279,6 +279,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Reproducible Build Quorum](Reproducible%20Build%20Quorum/) | Solidity | Security and Supply Chain | 2026-11-20 | Solidity quorum that attests a release only when independent rebuilders agree on its digest |
 | [Retry Amplification Analyzer](Retry%20Amplification%20Analyzer/) | Clojure | Infra and DevOps | 2026-11-03 | Computes worst case retry storm load, deadline inversions and unsafe retry policy across a service call graph |
 | [Runner Artifact Attestor](Runner%20Artifact%20Attestor/) | Bash | Security and Supply Chain | 2026-06-04 | Bash CI gate that writes and verifies a sha256 artifact manifest, blocks symlinks, stray files, leaked secrets and mismatched provenance before upload |
+| [Safetensors Shard Auditor](Safetensors%20Shard%20Auditor/) | Odin | Security and Supply Chain | 2026-12-09 | Audits safetensors shards and index maps for gaps, overlaps, truncation, parser tricks and NaN weights |
 | [SBOM Vulnerability Drift Gate](SBOM%20Vulnerability%20Drift%20Gate/) | Go | Security and Supply Chain | 2026-04-22 | Diffs two Trivy or Grype JSON scans and fails CI only on newly introduced vulnerabilities and severity escalations |
 | [Semver Range Intersector](Semver%20Range%20Intersector/) | Haxe | Infra and DevOps | 2026-10-31 | Intersects npm semver ranges with exact prerelease rules and names the minimal conflicting constraint core |
 | [SLO Burn Rate Rule Generator](SLO%20Burn%20Rate%20Rule%20Generator/) | Tcl | Infra and DevOps | 2026-10-03 | Generates Prometheus burn rate alerts from an SLO spec and rejects tiers whose threshold can never be reached |
