@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 236  |  **Source files:** 285  |  **Languages used:** 50 of 50  |  **Lines of code:** 195,944  |  **Span:** 2026-04-03 to 2026-12-09
+**Entries:** 237  |  **Source files:** 286  |  **Languages used:** 50 of 50  |  **Lines of code:** 197,241  |  **Span:** 2026-04-03 to 2026-12-10
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -57,7 +57,7 @@ Canonical order. A language at zero is next in line.
 | 30 | Gleam | .gleam | 4 |
 | 31 | Mojo | .mojo | 4 |
 | 32 | Odin | .odin | 4 |
-| 33 | V | .v | 3 |
+| 33 | V | .v | 4 |
 | 34 | D | .d | 3 |
 | 35 | Perl | .pl | 3 |
 | 36 | Raku | .raku | 3 |
@@ -84,7 +84,7 @@ Canonical order. A language at zero is next in line.
 | LLM and Inference | 29 |
 | Cost and Quota | 23 |
 | Streaming and Parsing | 23 |
-| Infra and DevOps | 51 |
+| Infra and DevOps | 52 |
 | Security and Supply Chain | 30 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
@@ -270,6 +270,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Prompt Template Compiler](Prompt%20Template%20Compiler/) | JavaScript | LLM and Inference | 2026-08-31 | Compiles {{ }} prompt templates once into a JS function with schema linting, token budget bounds and injection neutralization |
 | [Provider Health Circuit](Provider%20Health%20Circuit/) | Scala | LLM and Inference | 2026-04-16 | Scala circuit breaker and health scored router that fails over between LLM providers |
 | [Queue SLO Allocator](Queue%20SLO%20Allocator/) | C | Infra and DevOps | 2026-07-07 | Allocates a fixed worker pool across competing queues by SLO risk, from CSV telemetry on stdin |
+| [Quorum Change Planner](Quorum%20Change%20Planner/) | V | Infra and DevOps | 2026-12-10 | Orders Raft membership changes so every step keeps quorum and the most zone and node failure tolerance |
 | [RAG Prompt Firewall](RAG%20Prompt%20Firewall/) | Elixir | Security and Supply Chain | 2026-07-18 | Dependency-free Elixir CI gate that scans agent traces for prompt injection and retrieval poisoning, emits SARIF |
 | [Rate Limit Header Normalizer](Rate%20Limit%20Header%20Normalizer/) | ReScript | Cost and Quota | 2026-10-02 | Normalizes Anthropic, OpenAI and IETF rate limit headers into one snapshot and plans wait, proceed or give up |
 | [Realtime Stream Handler](Realtime%20Stream%20Handler/) | TypeScript | Streaming and Parsing | 2026-04-03 | Buffers Anthropic SDK text deltas into fixed size chunks with async backpressure and parallel stream fan out |
