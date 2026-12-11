@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 237  |  **Source files:** 286  |  **Languages used:** 50 of 50  |  **Lines of code:** 197,241  |  **Span:** 2026-04-03 to 2026-12-10
+**Entries:** 238  |  **Source files:** 287  |  **Languages used:** 50 of 50  |  **Lines of code:** 199,112  |  **Span:** 2026-04-03 to 2026-12-11
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -58,7 +58,7 @@ Canonical order. A language at zero is next in line.
 | 31 | Mojo | .mojo | 4 |
 | 32 | Odin | .odin | 4 |
 | 33 | V | .v | 4 |
-| 34 | D | .d | 3 |
+| 34 | D | .d | 4 |
 | 35 | Perl | .pl | 3 |
 | 36 | Raku | .raku | 3 |
 | 37 | Groovy | .groovy | 3 |
@@ -84,7 +84,7 @@ Canonical order. A language at zero is next in line.
 | LLM and Inference | 29 |
 | Cost and Quota | 23 |
 | Streaming and Parsing | 23 |
-| Infra and DevOps | 52 |
+| Infra and DevOps | 53 |
 | Security and Supply Chain | 30 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
@@ -165,6 +165,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Edge Quota Balancer](Edge%20Quota%20Balancer/) | Lua | Cost and Quota | 2026-05-24 | Lua CLI that reads per region quota telemetry as CSV and prints a safe, capped quota rebalancing plan |
 | [Edge SSE Replay Ledger](Edge%20SSE%20Replay%20Ledger/) | Lua | Streaming and Parsing | 2026-06-16 | Single file Lua SSE ledger with bounded replay, Last-Event-ID recovery, secret redaction and tenant filters |
 | [Edge Telemetry Backpressure Ring](Edge%20Telemetry%20Backpressure%20Ring/) | Zig | Edge and Carbon | 2026-09-09 | A battery powered sensor node loses its uplink for an hour, readings keep arriving, and a plain FIFO either |
+| [ELF Symbol Version Gate](ELF%20Symbol%20Version%20Gate/) | D | Infra and DevOps | 2026-12-11 | Gates binaries and wheels on glibc and libstdc++ symbol version ceilings, names culprit symbols, diffs ABI |
 | [Embedding Drift Attributor](Embedding%20Drift%20Attributor/) | Julia | Data and Vector | 2026-06-12 | Attributes embedding drift to the cohorts that moved, with permutation tests and bootstrap risk intervals |
 | [Embedding Similarity Search](Embedding%20Similarity%20Search/) | Mojo | Data and Vector | 2026-09-16 | Mojo cosine top k search kernel with a SIMD dot product, a bounded min heap and deterministic parallel scan |
 | [Eval Artifact Lineage Gate](Eval%20Artifact%20Lineage%20Gate/) | OCaml | Evals and Experiments | 2026-06-09 | Hash chained ledger and CI gate for LLM eval runs, proving dataset, prompt, model and cost lineage |
