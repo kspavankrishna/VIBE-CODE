@@ -1,0 +1,17 @@
+# A small but realistic sudoers file with the mistakes this tool is built to catch.
+Defaults env_reset
+Defaults secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+Defaults:%ci env_keep += "PYTHONPATH"
+
+User_Alias  ONCALL = priya, marco
+Runas_Alias SERVICE = app
+Cmnd_Alias  LOGS = /usr/bin/journalctl -u app, \
+                   /usr/bin/less /var/log/app/current
+
+root     ALL = (ALL:ALL) ALL
+%admin   ALL = (ALL) ALL
+ONCALL   ALL = (root) NOPASSWD: LOGS, /usr/bin/systemctl restart app
+%ci      ALL = (root) NOPASSWD: /usr/bin/python3 /opt/deploy/release.py
+dev      ALL = (SERVICE) NOPASSWD: /usr/bin/find
+app      ALL = (root) NOPASSWD: /usr/bin/cp
+helpdesk ALL = (ALL) ALL, !/bin/su, !/usr/bin/passwd root
