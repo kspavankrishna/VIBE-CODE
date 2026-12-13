@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 239  |  **Source files:** 288  |  **Languages used:** 50 of 50  |  **Lines of code:** 200,697  |  **Span:** 2026-04-03 to 2026-12-12
+**Entries:** 240  |  **Source files:** 289  |  **Languages used:** 50 of 50  |  **Lines of code:** 202,441  |  **Span:** 2026-04-03 to 2026-12-13
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -60,7 +60,7 @@ Canonical order. A language at zero is next in line.
 | 33 | V | .v | 4 |
 | 34 | D | .d | 4 |
 | 35 | Perl | .pl | 4 |
-| 36 | Raku | .raku | 3 |
+| 36 | Raku | .raku | 4 |
 | 37 | Groovy | .groovy | 3 |
 | 38 | Objective-C | .m | 3 |
 | 39 | PowerShell | .ps1 | 3 |
@@ -83,7 +83,7 @@ Canonical order. A language at zero is next in line.
 | MCP and Agent Tooling | 38 |
 | LLM and Inference | 29 |
 | Cost and Quota | 23 |
-| Streaming and Parsing | 23 |
+| Streaming and Parsing | 24 |
 | Infra and DevOps | 53 |
 | Security and Supply Chain | 31 |
 | Evals and Experiments | 13 |
@@ -189,6 +189,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [HPA Behavior Simulator](HPA%20Behavior%20Simulator/) | Clojure | Infra and DevOps | 2026-12-03 | Replays real Kubernetes HPA math on your traffic to catch flapping, slow scale up and waste before deploy |
 | [HTML Prompt Injection Firewall](HTML%20Prompt%20Injection%20Firewall/) | PHP | Security and Supply Chain | 2026-04-27 | Single file PHP firewall that extracts LLM safe text from untrusted HTML and scores it for prompt injection |
 | [HTTP Cache Freshness Simulator](HTTP%20Cache%20Freshness%20Simulator/) | Haxe | Edge and Carbon | 2026-11-30 | Replays RFC 9111 and CDN-Cache-Control decisions per second and flags cache headers that leak or do nothing |
+| [HTTP Structured Field Auditor](HTTP%20Structured%20Field%20Auditor/) | Raku | Streaming and Parsing | 2026-12-13 | Strict RFC 9651 parser and header checker that shows which byte makes a recipient drop a structured field |
 | [Hybrid Inference Router](Hybrid%20Inference%20Router/) | Swift | LLM and Inference | 2026-04-23 | Swift actor that routes each inference request local or remote from live latency, cost, battery and privacy signals, with deadline aware hedging |
 | [Hybrid Logical Clock](Hybrid%20Logical%20Clock/) | Gleam | Infra and DevOps | 2026-10-11 | Drift bounded hybrid logical clock with restart recovery, sortable wire format and a convergent LWW map |
 | [Incremental JSON Boundary Tracker](Incremental%20JSON%20Boundary%20Tracker/) | Python | Streaming and Parsing | 2026-04-10 | Character level state machine that detects when the first complete JSON value has arrived in an LLM token stream |
