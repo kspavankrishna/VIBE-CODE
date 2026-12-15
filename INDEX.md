@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 241  |  **Source files:** 290  |  **Languages used:** 50 of 50  |  **Lines of code:** 205,059  |  **Span:** 2026-04-03 to 2026-12-14
+**Entries:** 242  |  **Source files:** 291  |  **Languages used:** 50 of 50  |  **Lines of code:** 207,283  |  **Span:** 2026-04-03 to 2026-12-15
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -62,7 +62,7 @@ Canonical order. A language at zero is next in line.
 | 35 | Perl | .pl | 4 |
 | 36 | Raku | .raku | 4 |
 | 37 | Groovy | .groovy | 4 |
-| 38 | Objective-C | .m | 3 |
+| 38 | Objective-C | .m | 4 |
 | 39 | PowerShell | .ps1 | 3 |
 | 40 | SQL | .sql | 3 |
 | 41 | Solidity | .sol | 3 |
@@ -84,7 +84,7 @@ Canonical order. A language at zero is next in line.
 | LLM and Inference | 29 |
 | Cost and Quota | 23 |
 | Streaming and Parsing | 24 |
-| Infra and DevOps | 54 |
+| Infra and DevOps | 55 |
 | Security and Supply Chain | 31 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
@@ -327,6 +327,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Trace Secret Scrubber](Trace%20Secret%20Scrubber/) | Python | Security and Supply Chain | 2026-04-10 | Your service logs a prompt, a tool call and a dict of request headers |
 | [Trace Tail Sampler](Trace%20Tail%20Sampler/) | Haskell | Infra and DevOps | 2026-05-24 | Deterministic FNV-1a trace sampler that keeps error and latency-tail spans instead of a flat random slice |
 | [Unified Rate Limit Coordinator](Unified%20Rate%20Limit%20Coordinator/) | TypeScript | LLM and Inference | 2026-04-10 | One TypeScript class that holds the rate limit rules for every API your app talks to, so concurrency, token |
+| [Universal Link Match Simulator](Universal%20Link%20Match%20Simulator/) | Objective-C | Infra and DevOps | 2026-12-15 | Replays AASA matching to show which URLs open the app and proves which components can never fire |
 | [Untrusted Code Resource Governor](Untrusted%20Code%20Resource%20Governor/) | Java | Security and Supply Chain | 2026-09-03 | Runs untrusted or LLM-generated Java in-process under wall clock, CPU and allocation budgets with a blocklist classloader |
 | [Vector Cache LRU](Vector%20Cache%20LRU/) | Rust | LLM and Inference | 2026-04-08 | Thread safe bounded LRU cache for f32 embedding vectors in Rust, with byte level payload accounting |
 | [Vector Index Lease Guard](Vector%20Index%20Lease%20Guard/) | Haskell | Data and Vector | 2026-07-21 | Haskell CI gate that fails the build on stale, expired, cross-tenant or revoked RAG vector index leases |
