@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 244  |  **Source files:** 293  |  **Languages used:** 50 of 50  |  **Lines of code:** 209,821  |  **Span:** 2026-04-03 to 2026-12-18
+**Entries:** 245  |  **Source files:** 294  |  **Languages used:** 50 of 50  |  **Lines of code:** 210,472  |  **Span:** 2026-04-03 to 2026-12-19
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -65,7 +65,7 @@ Canonical order. A language at zero is next in line.
 | 38 | Objective-C | .m | 4 |
 | 39 | PowerShell | .ps1 | 4 |
 | 40 | SQL | .sql | 4 |
-| 41 | Solidity | .sol | 3 |
+| 41 | Solidity | .sol | 4 |
 | 42 | Fortran | .f90 | 3 |
 | 43 | Ada | .adb | 3 |
 | 44 | Racket | .rkt | 3 |
@@ -82,7 +82,7 @@ Canonical order. A language at zero is next in line.
 |---|---:|
 | MCP and Agent Tooling | 38 |
 | LLM and Inference | 29 |
-| Cost and Quota | 23 |
+| Cost and Quota | 24 |
 | Streaming and Parsing | 24 |
 | Infra and DevOps | 56 |
 | Security and Supply Chain | 32 |
@@ -201,6 +201,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Inference Hedge Planner](Inference%20Hedge%20Planner/) | Go | LLM and Inference | 2026-05-16 | Go planner that scores LLM providers on tail latency, cost and health, then times an adaptive hedge |
 | [Inference Invoice Reconciler](Inference%20Invoice%20Reconciler/) | Haskell | Cost and Quota | 2026-05-07 | Reconciles LLM provider invoices against gateway traces to catch duplicate, orphaned and mis-cached billing |
 | [Inference Lease Allocator](Inference%20Lease%20Allocator/) | OCaml | LLM and Inference | 2026-07-02 | OCaml admission controller that admits, queues or rejects LLM inference requests against budget, residency, health and deadline limits |
+| [Inference Payment Channel](Inference%20Payment%20Channel/) | Solidity | Cost and Quota | 2026-12-19 | ERC-20 payment channel for per request inference: cumulative EIP-712 vouchers, batch settle, timed exit |
 | [Inference Quota Broker](Inference%20Quota%20Broker/) | Ruby | Cost and Quota | 2026-04-25 | Ruby lease-based admission control broker for multi-dimensional LLM rate, token, cost and concurrency quotas |
 | [Inference Route Budget](Inference%20Route%20Budget/) | OCaml | Cost and Quota | 2026-07-22 | Audits AI gateway routes from a CSV export against cost, latency, carbon and data residency budgets |
 | [Inference Spend Circuit](Inference%20Spend%20Circuit/) | C | Cost and Quota | 2026-07-03 | Per tenant rolling token and spend admission control for LLM gateways, in dependency free C |
