@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 245  |  **Source files:** 294  |  **Languages used:** 50 of 50  |  **Lines of code:** 210,472  |  **Span:** 2026-04-03 to 2026-12-19
+**Entries:** 246  |  **Source files:** 295  |  **Languages used:** 50 of 50  |  **Lines of code:** 212,100  |  **Span:** 2026-04-03 to 2026-12-20
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -66,7 +66,7 @@ Canonical order. A language at zero is next in line.
 | 39 | PowerShell | .ps1 | 4 |
 | 40 | SQL | .sql | 4 |
 | 41 | Solidity | .sol | 4 |
-| 42 | Fortran | .f90 | 3 |
+| 42 | Fortran | .f90 | 4 |
 | 43 | Ada | .adb | 3 |
 | 44 | Racket | .rkt | 3 |
 | 45 | Elm | .elm | 3 |
@@ -84,7 +84,7 @@ Canonical order. A language at zero is next in line.
 | LLM and Inference | 29 |
 | Cost and Quota | 24 |
 | Streaming and Parsing | 24 |
-| Infra and DevOps | 56 |
+| Infra and DevOps | 57 |
 | Security and Supply Chain | 32 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
@@ -130,6 +130,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Agent Trace Protocol Checker](Agent%20Trace%20Protocol%20Checker/) | Racket | MCP and Agent Tooling | 2026-09-29 | Racket linter that finds leaked calls, orphan results and sequence gaps in JSONL agent traces |
 | [Agent Worktree Pool Manager](Agent%20Worktree%20Pool%20Manager/) | Bash | MCP and Agent Tooling | 2026-08-30 | Crash-safe flock-guarded git worktree pool that hands isolated slots to parallel AI coding agents |
 | [Batch Request Sharder](Batch%20Request%20Sharder/) | Haskell | LLM and Inference | 2026-05-07 | Deterministic Haskell sharder that packs LLM batch queues under token, byte, deadline and per-tenant limits |
+| [Benchmark Changepoint Detector](Benchmark%20Changepoint%20Detector/) | Fortran | Infra and DevOps | 2026-12-20 | E-divisive change points with permutation tests name the commit where a noisy CI benchmark shifted |
 | [Build Kit Cache Forensics](Build%20Kit%20Cache%20Forensics/) | JavaScript | Infra and DevOps | 2026-05-19 | Finds the first uncached BuildKit vertex behind a slow Docker build and the Dockerfile line that caused it |
 | [Canary Evidence Spender](Canary%20Evidence%20Spender/) | R | Evals and Experiments | 2026-06-11 | Per-cohort Welch non-inferiority gate for LLM canary evals that plans and budgets the next samples by risk |
 | [Carbon Aware Eval Planner](Carbon%20Aware%20Eval%20Planner/) | Dart | Edge and Carbon | 2026-05-24 | Dart CLI that schedules deadline bound AI eval and batch jobs into the cleanest and cheapest grid slots |
