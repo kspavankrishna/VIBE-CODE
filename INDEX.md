@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 246  |  **Source files:** 295  |  **Languages used:** 50 of 50  |  **Lines of code:** 212,100  |  **Span:** 2026-04-03 to 2026-12-20
+**Entries:** 247  |  **Source files:** 296  |  **Languages used:** 50 of 50  |  **Lines of code:** 214,531  |  **Span:** 2026-04-03 to 2026-12-21
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -67,7 +67,7 @@ Canonical order. A language at zero is next in line.
 | 40 | SQL | .sql | 4 |
 | 41 | Solidity | .sol | 4 |
 | 42 | Fortran | .f90 | 4 |
-| 43 | Ada | .adb | 3 |
+| 43 | Ada | .adb | 4 |
 | 44 | Racket | .rkt | 3 |
 | 45 | Elm | .elm | 3 |
 | 46 | PureScript | .purs | 3 |
@@ -88,7 +88,7 @@ Canonical order. A language at zero is next in line.
 | Security and Supply Chain | 32 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
-| Edge and Carbon | 11 |
+| Edge and Carbon | 12 |
 
 ## All entries
 
@@ -342,3 +342,4 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Wasm Memory Lease Zig](Wasm%20Memory%20Lease%20Zig/) | Zig | Infra and DevOps | 2026-05-24 | Deterministic Wasm memory lease planner in Zig that grants tenant sandbox memory by priority-per-TTL from CSV |
 | [Webhook Replay Fence](Webhook%20Replay%20Fence/) | PHP | Security and Supply Chain | 2026-05-24 | Single file PHP webhook replay fence: fingerprints deliveries, prunes by TTL and locks a file ledger |
 | [Workflow Failure Fingerprint](Workflow%20Failure%20Fingerprint/) | TypeScript | Infra and DevOps | 2026-05-30 | Clusters raw CI logs into stable redacted failure fingerprints with a severity, category and rerun decision |
+| [Worst Case Stack Auditor](Worst%20Case%20Stack%20Auditor/) | Ada | Edge and Carbon | 2026-12-21 | Proves worst case stack depth per task and ISR from GCC call graph files, failing CI on any gap |
