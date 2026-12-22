@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 247  |  **Source files:** 296  |  **Languages used:** 50 of 50  |  **Lines of code:** 214,531  |  **Span:** 2026-04-03 to 2026-12-21
+**Entries:** 248  |  **Source files:** 297  |  **Languages used:** 50 of 50  |  **Lines of code:** 216,428  |  **Span:** 2026-04-03 to 2026-12-21
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -68,7 +68,7 @@ Canonical order. A language at zero is next in line.
 | 41 | Solidity | .sol | 4 |
 | 42 | Fortran | .f90 | 4 |
 | 43 | Ada | .adb | 4 |
-| 44 | Racket | .rkt | 3 |
+| 44 | Racket | .rkt | 4 |
 | 45 | Elm | .elm | 3 |
 | 46 | PureScript | .purs | 3 |
 | 47 | ReScript | .res | 3 |
@@ -85,7 +85,7 @@ Canonical order. A language at zero is next in line.
 | Cost and Quota | 24 |
 | Streaming and Parsing | 24 |
 | Infra and DevOps | 57 |
-| Security and Supply Chain | 32 |
+| Security and Supply Chain | 33 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
 | Edge and Carbon | 12 |
@@ -194,6 +194,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [HTTP Structured Field Auditor](HTTP%20Structured%20Field%20Auditor/) | Raku | Streaming and Parsing | 2026-12-13 | Strict RFC 9651 parser and header checker that shows which byte makes a recipient drop a structured field |
 | [Hybrid Inference Router](Hybrid%20Inference%20Router/) | Swift | LLM and Inference | 2026-04-23 | Swift actor that routes each inference request local or remote from live latency, cost, battery and privacy signals, with deadline aware hedging |
 | [Hybrid Logical Clock](Hybrid%20Logical%20Clock/) | Gleam | Infra and DevOps | 2026-10-11 | Drift bounded hybrid logical clock with restart recovery, sortable wire format and a convergent LWW map |
+| [IAM Access Widening Prover](IAM%20Access%20Widening%20Prover/) | Racket | Security and Supply Chain | 2026-12-21 | Proves whether an IAM policy change allows any new request and prints the exact request that shows it |
 | [Incremental JSON Boundary Tracker](Incremental%20JSON%20Boundary%20Tracker/) | Python | Streaming and Parsing | 2026-04-10 | Character level state machine that detects when the first complete JSON value has arrived in an LLM token stream |
 | [Inference Admission Ledger](Inference%20Admission%20Ledger/) | Elixir | Cost and Quota | 2026-04-29 | Elixir GenServer that leases concurrency, token and spend budget to LLM calls before they start |
 | [Inference Backpressure Scheduler](Inference%20Backpressure%20Scheduler/) | C++ | LLM and Inference | 2026-04-14 | C++17 per-stream backpressure scheduler for LLM token streaming with deficit round robin dispatch and bounded queues |
