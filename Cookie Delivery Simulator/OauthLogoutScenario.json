@@ -1,0 +1,46 @@
+{
+  "description": "Sign in through an identity provider that posts back, use the app, embed it, sign out.",
+  "profiles": ["chromium", "firefox", "safari"],
+  "start": "Tue, 22 Dec 2026 10:00:00 GMT",
+  "steps": [
+    {
+      "label": "start sign in",
+      "navigate": "https://app.example.com/auth/login",
+      "setCookie": "oauth_state=demo; Secure; HttpOnly"
+    },
+    {
+      "label": "identity provider posts back",
+      "after": "3m",
+      "navigate": "https://app.example.com/auth/callback",
+      "method": "POST",
+      "from": "https://login.idp.example/consent",
+      "setCookie": "sid=demo; Domain=example.com; Path=/; Secure; HttpOnly; SameSite=Lax",
+      "expect": { "sent": "oauth_state", "stored": "sid" },
+      "redirects": [
+        { "status": 303, "url": "/home", "expect": { "sent": "sid" } }
+      ]
+    },
+    {
+      "label": "app calls its api",
+      "fetch": "https://api.example.com/v1/me",
+      "page": "https://app.example.com/home",
+      "credentials": "include",
+      "expect": { "sent": "sid" }
+    },
+    {
+      "label": "partner embeds the widget",
+      "frame": "https://app.example.com/widget",
+      "page": "https://partner.example.net/",
+      "expect": { "notSent": "sid" }
+    },
+    {
+      "label": "sign out",
+      "after": "2h",
+      "navigate": "https://app.example.com/auth/logout",
+      "method": "POST",
+      "from": "https://app.example.com/home",
+      "setCookie": "sid=; Path=/; Max-Age=0",
+      "expect": { "notStored": "sid" }
+    }
+  ]
+}

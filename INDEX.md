@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 248  |  **Source files:** 297  |  **Languages used:** 50 of 50  |  **Lines of code:** 216,428  |  **Span:** 2026-04-03 to 2026-12-21
+**Entries:** 249  |  **Source files:** 301  |  **Languages used:** 50 of 50  |  **Lines of code:** 220,643  |  **Span:** 2026-04-03 to 2026-12-22
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -69,7 +69,7 @@ Canonical order. A language at zero is next in line.
 | 42 | Fortran | .f90 | 4 |
 | 43 | Ada | .adb | 4 |
 | 44 | Racket | .rkt | 4 |
-| 45 | Elm | .elm | 3 |
+| 45 | Elm | .elm | 4 |
 | 46 | PureScript | .purs | 3 |
 | 47 | ReScript | .res | 3 |
 | 48 | Tcl | .tcl | 3 |
@@ -85,7 +85,7 @@ Canonical order. A language at zero is next in line.
 | Cost and Quota | 24 |
 | Streaming and Parsing | 24 |
 | Infra and DevOps | 57 |
-| Security and Supply Chain | 33 |
+| Security and Supply Chain | 34 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
 | Edge and Carbon | 12 |
@@ -151,6 +151,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Content Defined Chunker](Content%20Defined%20Chunker/) | Odin | Data and Vector | 2026-09-17 | Odin gear hash FastCDC chunker with stable boundaries and a manifest diff against fixed size chunking |
 | [Context Window Optimizer](Context%20Window%20Optimizer/) | Python | LLM and Inference | 2026-04-09 | Scores LLM chat history by recency, role and query overlap, then evicts weakest turns to fit a token budget |
 | [Context Window Packer](Context%20Window%20Packer/) | Python | LLM and Inference | 2026-04-09 | Packs chat history into an LLM context window, pinning critical messages and reserving output tokens |
+| [Cookie Delivery Simulator](Cookie%20Delivery%20Simulator/) | Elm | Security and Supply Chain | 2026-12-22 | Replays login, OAuth and logout flows and explains every cookie a browser drops, withholds or fails to delete |
 | [CORS Preflight Simulator](CORS%20Preflight%20Simulator/) | ReScript | Security and Supply Chain | 2026-11-28 | Runs the Fetch CORS algorithm on requests, HAR files and live probes to name the exact rule that blocks |
 | [Cron Herd Auditor](Cron%20Herd%20Auditor/) | Raku | Infra and DevOps | 2026-10-17 | Finds cron minutes where jobs pile up, schedules that lie and DST hazards, then plans a stagger |
 | [CSP Policy Evaluator](CSP%20Policy%20Evaluator/) | Elm | Security and Supply Chain | 2026-11-26 | CSP3 accurate Content Security Policy evaluator: per URL allow decisions, bypass hosts and policy conflicts |
