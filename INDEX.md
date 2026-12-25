@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 250  |  **Source files:** 315  |  **Languages used:** 50 of 50  |  **Lines of code:** 223,045  |  **Span:** 2026-04-03 to 2026-12-23
+**Entries:** 251  |  **Source files:** 324  |  **Languages used:** 50 of 50  |  **Lines of code:** 226,031  |  **Span:** 2026-04-03 to 2026-12-24
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -71,7 +71,7 @@ Canonical order. A language at zero is next in line.
 | 44 | Racket | .rkt | 4 |
 | 45 | Elm | .elm | 4 |
 | 46 | PureScript | .purs | 4 |
-| 47 | ReScript | .res | 3 |
+| 47 | ReScript | .res | 4 |
 | 48 | Tcl | .tcl | 3 |
 | 49 | Haxe | .hx | 3 |
 | 50 | CUDA | .cu | 3 |
@@ -84,7 +84,7 @@ Canonical order. A language at zero is next in line.
 | LLM and Inference | 29 |
 | Cost and Quota | 24 |
 | Streaming and Parsing | 24 |
-| Infra and DevOps | 58 |
+| Infra and DevOps | 59 |
 | Security and Supply Chain | 34 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
@@ -300,6 +300,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Sequential Eval Quorum](Sequential%20Eval%20Quorum/) | Elixir | Evals and Experiments | 2026-06-17 | Sequential eval gate in Elixir that dedupes streamed canary evidence and returns promote or rollback |
 | [Smart Doc Chunker](Smart%20Doc%20Chunker/) | Bash | Data and Vector | 2026-04-05 | Bash chunker that splits .txt/.md/.log files into token bounded chunks and emits a manifest.json |
 | [Smart Token Budget Manager](Smart%20Token%20Budget%20Manager/) | Python | Cost and Quota | 2026-04-05 | In-process token and cost budget guard for LLM APIs, with per user sliding window limits and pre-call cost estimates |
+| [Source Map Truth Checker](Source%20Map%20Truth%20Checker/) | ReScript | Infra and DevOps | 2026-12-24 | Proves a source map still fits its bundle, pinpoints shifts from post build edits and repairs the map |
 | [Speculative Decode Verifier](Speculative%20Decode%20Verifier/) | V | LLM and Inference | 2026-09-18 | Replays speculative decoding traces to verify accept/reject sampling, residual math and KV cache rollback |
 | [Stable Code Chunk Planner](Stable%20Code%20Chunk%20Planner/) | Java | LLM and Inference | 2026-04-22 | Deterministic Java CLI that chunks a repo at declaration boundaries and emits an NDJSON manifest with stable IDs |
 | [Stable HTML Change Detector](Stable%20HTML%20Change%20Detector/) | TypeScript | Streaming and Parsing | 2026-04-27 | Fingerprints semantic HTML blocks so page monitors alert on real content changes, not framework churn |

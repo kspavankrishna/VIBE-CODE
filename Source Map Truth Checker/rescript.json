@@ -1,0 +1,6 @@
+{
+  "name": "source-map-truth-checker",
+  "sources": [{ "dir": ".", "subdirs": false }],
+  "package-specs": [{ "module": "esmodule", "in-source": true }],
+  "suffix": ".res.mjs"
+}
