@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 251  |  **Source files:** 324  |  **Languages used:** 50 of 50  |  **Lines of code:** 226,031  |  **Span:** 2026-04-03 to 2026-12-24
+**Entries:** 252  |  **Source files:** 328  |  **Languages used:** 50 of 50  |  **Lines of code:** 228,745  |  **Span:** 2026-04-03 to 2026-12-25
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -72,7 +72,7 @@ Canonical order. A language at zero is next in line.
 | 45 | Elm | .elm | 4 |
 | 46 | PureScript | .purs | 4 |
 | 47 | ReScript | .res | 4 |
-| 48 | Tcl | .tcl | 3 |
+| 48 | Tcl | .tcl | 4 |
 | 49 | Haxe | .hx | 3 |
 | 50 | CUDA | .cu | 3 |
 
@@ -84,7 +84,7 @@ Canonical order. A language at zero is next in line.
 | LLM and Inference | 29 |
 | Cost and Quota | 24 |
 | Streaming and Parsing | 24 |
-| Infra and DevOps | 59 |
+| Infra and DevOps | 60 |
 | Security and Supply Chain | 34 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
@@ -292,6 +292,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Runner Artifact Attestor](Runner%20Artifact%20Attestor/) | Bash | Security and Supply Chain | 2026-06-04 | Bash CI gate that writes and verifies a sha256 artifact manifest, blocks symlinks, stray files, leaked secrets and mismatched provenance before upload |
 | [Safetensors Shard Auditor](Safetensors%20Shard%20Auditor/) | Odin | Security and Supply Chain | 2026-12-09 | Audits safetensors shards and index maps for gaps, overlaps, truncation, parser tricks and NaN weights |
 | [SBOM Vulnerability Drift Gate](SBOM%20Vulnerability%20Drift%20Gate/) | Go | Security and Supply Chain | 2026-04-22 | Diffs two Trivy or Grype JSON scans and fails CI only on newly introduced vulnerabilities and severity escalations |
+| [SDC Timing Exception Auditor](SDC%20Timing%20Exception%20Auditor/) | Tcl | Infra and DevOps | 2026-12-25 | Finds SDC and XDC timing constraints that silently do nothing, with exact setup and hold math per clock pair |
 | [Semver Range Intersector](Semver%20Range%20Intersector/) | Haxe | Infra and DevOps | 2026-10-31 | Intersects npm semver ranges with exact prerelease rules and names the minimal conflicting constraint core |
 | [SLO Burn Rate Rule Generator](SLO%20Burn%20Rate%20Rule%20Generator/) | Tcl | Infra and DevOps | 2026-10-03 | Generates Prometheus burn rate alerts from an SLO spec and rejects tiers whose threshold can never be reached |
 | [SSE Stream Decoder](SSE%20Stream%20Decoder/) | C | Streaming and Parsing | 2026-04-17 | Chunk-safe C decoder for Server-Sent Events with CRLF handling, bounded buffers and Last-Event-ID tracking |
