@@ -1,0 +1,20 @@
+# Fleet broker. Broken on purpose, run the auditor on it.
+topic read announcements/#
+
+user dashboard
+topic read devices/#
+topic read devices/+/status
+
+user ota-service
+topic write devices/+/firmware
+topic deny devices/+/firmware
+
+user field-tech
+topic readwrite devices/#
+topic read tickets/%u/open
+
+pattern readwrite devices/%c/#
+pattern write telemetry/%u/up
+pattern read telemetry/#
+pattern readwrite %u/scratch
+pattern deny devices/+/secrets

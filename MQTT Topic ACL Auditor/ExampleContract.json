@@ -1,0 +1,12 @@
+{
+  "clients": [
+    { "name": "thermostat", "username": "thermo-1", "clientId": "thermo-1" },
+    { "name": "dashboard", "username": "dashboard", "clientId": "grafana" }
+  ],
+  "expect": [
+    { "client": "thermostat", "can": "write", "topic": "telemetry/thermo-1/up" },
+    { "client": "thermostat", "cannot": "write", "topic": "telemetry/thermo-2/#" },
+    { "client": "dashboard", "can": "read", "topic": "devices/+/status" },
+    { "client": "dashboard", "cannot": "read", "topic": "devices/+/secrets" }
+  ]
+}

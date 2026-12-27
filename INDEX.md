@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 252  |  **Source files:** 328  |  **Languages used:** 50 of 50  |  **Lines of code:** 228,745  |  **Span:** 2026-04-03 to 2026-12-25
+**Entries:** 253  |  **Source files:** 333  |  **Languages used:** 50 of 50  |  **Lines of code:** 230,743  |  **Span:** 2026-04-03 to 2026-12-26
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -73,7 +73,7 @@ Canonical order. A language at zero is next in line.
 | 46 | PureScript | .purs | 4 |
 | 47 | ReScript | .res | 4 |
 | 48 | Tcl | .tcl | 4 |
-| 49 | Haxe | .hx | 3 |
+| 49 | Haxe | .hx | 4 |
 | 50 | CUDA | .cu | 3 |
 
 ## Topics
@@ -85,7 +85,7 @@ Canonical order. A language at zero is next in line.
 | Cost and Quota | 24 |
 | Streaming and Parsing | 24 |
 | Infra and DevOps | 60 |
-| Security and Supply Chain | 34 |
+| Security and Supply Chain | 35 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
 | Edge and Carbon | 12 |
@@ -253,6 +253,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Model Gateway Spend Firewall](Model%20Gateway%20Spend%20Firewall/) | PHP | Cost and Quota | 2026-08-21 | Single file PHP CLI that audits AI gateway events against price books, tenant budgets, quotas and prompt secrets |
 | [MoE Expert Router](MoE%20Expert%20Router/) | CUDA | LLM and Inference | 2026-11-01 | Deterministic atomic free top-k MoE router with capacity drops, rotation, NaN safety and balance losses |
 | [Monorepo Release Planner](Monorepo%20Release%20Planner/) | Gleam | Infra and DevOps | 2026-12-07 | Plans monorepo releases from Conventional Commits with revert pairs, prerelease channels and publish order |
+| [MQTT Topic ACL Auditor](MQTT%20Topic%20ACL%20Auditor/) | Haxe | Security and Supply Chain | 2026-12-26 | Proves which MQTT topics each Mosquitto client can reach, finds ACL leaks and dead rules, diffs access |
 | [Network Policy Reachability Auditor](Network%20Policy%20Reachability%20Auditor/) | Racket | Security and Supply Chain | 2026-11-25 | Replays Kubernetes NetworkPolicy to explain who reaches whom and gates CI on allow and deny expectations |
 | [Nginx Location Shadow Auditor](Nginx%20Location%20Shadow%20Auditor/) | Perl | Security and Supply Chain | 2026-11-13 | Replays nginx location matching to find auth, allowlist and header rules that a regex location skips |
 | [OTel Agent Critical Path](OTel%20Agent%20Critical%20Path/) | D | Infra and DevOps | 2026-10-15 | D CLI that finds the real critical path in OTel agent traces, ranks LLM and tool time and prices the gain |
