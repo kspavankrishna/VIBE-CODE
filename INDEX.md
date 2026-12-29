@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 254  |  **Source files:** 337  |  **Languages used:** 50 of 50  |  **Lines of code:** 232,805  |  **Span:** 2026-04-03 to 2026-12-27
+**Entries:** 255  |  **Source files:** 339  |  **Languages used:** 50 of 50  |  **Lines of code:** 234,770  |  **Span:** 2026-04-03 to 2026-12-28
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -30,7 +30,7 @@ Canonical order. A language at zero is next in line.
 | 3 | Rust | .rs | 8 |
 | 4 | Go | .go | 6 |
 | 5 | Bash | .sh | 8 |
-| 6 | JavaScript | .js | 4 |
+| 6 | JavaScript | .js | 5 |
 | 7 | Kotlin | .kt | 4 |
 | 8 | Java | .java | 5 |
 | 9 | C# | .cs | 6 |
@@ -84,7 +84,7 @@ Canonical order. A language at zero is next in line.
 | LLM and Inference | 30 |
 | Cost and Quota | 24 |
 | Streaming and Parsing | 24 |
-| Infra and DevOps | 60 |
+| Infra and DevOps | 61 |
 | Security and Supply Chain | 35 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
@@ -188,6 +188,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Gateway Failover Budget Governor](Gateway%20Failover%20Budget%20Governor/) | Dart | LLM and Inference | 2026-08-19 | Dart CLI that scores LLM gateway endpoints on cost, latency, residency and tenant budget, then emits an auditable JSON failover plan per request |
 | [Gradient Concurrency Limiter](Gradient%20Concurrency%20Limiter/) | Lua | LLM and Inference | 2026-09-10 | Adaptive gradient-based concurrency limiter in Lua for OpenResty LLM inference gateways, no dependencies |
 | [Gradle Verification Drift Gate](Gradle%20Verification%20Drift%20Gate/) | Groovy | Security and Supply Chain | 2026-09-22 | Diffs Gradle verification-metadata.xml files and fails CI on weakened trust, changed hashes or coverage gaps |
+| [Heap Leak Attributor](Heap%20Leak%20Attributor/) | JavaScript | Infra and DevOps | 2026-12-28 | Compares V8 heap snapshots to name the exact holder, path and bytes per request behind a Node.js leak |
 | [Hourly Energy Matching Ledger](Hourly%20Energy%20Matching%20Ledger/) | Clojure | Edge and Carbon | 2026-10-07 | Exact max flow hourly 24/7 clean energy matching of certificates to load, with the annual claim gap priced |
 | [HPA Behavior Simulator](HPA%20Behavior%20Simulator/) | Clojure | Infra and DevOps | 2026-12-03 | Replays real Kubernetes HPA math on your traffic to catch flapping, slow scale up and waste before deploy |
 | [HTML Prompt Injection Firewall](HTML%20Prompt%20Injection%20Firewall/) | PHP | Security and Supply Chain | 2026-04-27 | Single file PHP firewall that extracts LLM safe text from untrusted HTML and scores it for prompt injection |
