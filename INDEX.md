@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 255  |  **Source files:** 339  |  **Languages used:** 50 of 50  |  **Lines of code:** 234,770  |  **Span:** 2026-04-03 to 2026-12-28
+**Entries:** 256  |  **Source files:** 341  |  **Languages used:** 50 of 50  |  **Lines of code:** 237,204  |  **Span:** 2026-04-03 to 2026-12-29
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -31,7 +31,7 @@ Canonical order. A language at zero is next in line.
 | 4 | Go | .go | 6 |
 | 5 | Bash | .sh | 8 |
 | 6 | JavaScript | .js | 5 |
-| 7 | Kotlin | .kt | 4 |
+| 7 | Kotlin | .kt | 5 |
 | 8 | Java | .java | 5 |
 | 9 | C# | .cs | 6 |
 | 10 | Swift | .swift | 5 |
@@ -84,7 +84,7 @@ Canonical order. A language at zero is next in line.
 | LLM and Inference | 30 |
 | Cost and Quota | 24 |
 | Streaming and Parsing | 24 |
-| Infra and DevOps | 61 |
+| Infra and DevOps | 62 |
 | Security and Supply Chain | 35 |
 | Evals and Experiments | 13 |
 | Data and Vector | 14 |
@@ -143,6 +143,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Causal Release Guard](Causal%20Release%20Guard/) | Julia | Evals and Experiments | 2026-07-07 | Stratified bootstrap canary analysis in Julia that returns a ship, hold or block release decision |
 | [Checkout Portability Auditor](Checkout%20Portability%20Auditor/) | PowerShell | Infra and DevOps | 2026-12-17 | Audits the git index for paths, line endings and symlinks that break checkout on Windows, macOS or Linux |
 | [CIDR Allocation Planner](CIDR%20Allocation%20Planner/) | Nim | Infra and DevOps | 2026-12-05 | Audits IPv4 and IPv6 address plans for overlapping CIDRs and carves new subnets by best fit, never moving one |
+| [Classpath Linkage Auditor](Classpath%20Linkage%20Auditor/) | Kotlin | Infra and DevOps | 2026-12-29 | Reads every jar the way the JVM links it and shows which NoSuchMethodError your own code can reach |
 | [Codeowners Shadow Auditor](Codeowners%20Shadow%20Auditor/) | PureScript | Security and Supply Chain | 2026-10-28 | Proves which CODEOWNERS rules never fire, which drop owners and which files end up unowned |
 | [Complexity Regression Sentinel](Complexity%20Regression%20Sentinel/) | Rust | Infra and DevOps | 2026-08-28 | Rust CLI that diffs per function loop nesting between git refs and fails CI on O(n^2) regressions |
 | [Composer Risk Ledger](Composer%20Risk%20Ledger/) | PHP | Security and Supply Chain | 2026-07-16 | Scores composer.lock supply chain risk offline and gates CI with JSON, Markdown or SARIF output |
