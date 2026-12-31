@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 256  |  **Source files:** 341  |  **Languages used:** 50 of 50  |  **Lines of code:** 237,204  |  **Span:** 2026-04-03 to 2026-12-29
+**Entries:** 257  |  **Source files:** 343  |  **Languages used:** 50 of 50  |  **Lines of code:** 238,990  |  **Span:** 2026-04-03 to 2026-12-30
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -42,7 +42,7 @@ Canonical order. A language at zero is next in line.
 | 15 | Zig | .zig | 6 |
 | 16 | Lua | .lua | 6 |
 | 17 | Elixir | .ex | 9 |
-| 18 | Scala | .scala | 4 |
+| 18 | Scala | .scala | 5 |
 | 19 | Haskell | .hs | 7 |
 | 20 | OCaml | .ml | 7 |
 | 21 | C | .c | 7 |
@@ -87,7 +87,7 @@ Canonical order. A language at zero is next in line.
 | Infra and DevOps | 62 |
 | Security and Supply Chain | 35 |
 | Evals and Experiments | 13 |
-| Data and Vector | 14 |
+| Data and Vector | 15 |
 | Edge and Carbon | 12 |
 
 ## All entries
@@ -305,6 +305,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Smart Doc Chunker](Smart%20Doc%20Chunker/) | Bash | Data and Vector | 2026-04-05 | Bash chunker that splits .txt/.md/.log files into token bounded chunks and emits a manifest.json |
 | [Smart Token Budget Manager](Smart%20Token%20Budget%20Manager/) | Python | Cost and Quota | 2026-04-05 | In-process token and cost budget guard for LLM APIs, with per user sliding window limits and pre-call cost estimates |
 | [Source Map Truth Checker](Source%20Map%20Truth%20Checker/) | ReScript | Infra and DevOps | 2026-12-24 | Proves a source map still fits its bundle, pinpoints shifts from post build edits and repairs the map |
+| [Spark Wall Clock Auditor](Spark%20Wall%20Clock%20Auditor/) | Scala | Data and Vector | 2026-12-30 | Charges every millisecond of a Spark run to one cause, then replays it to rank fixes by time saved |
 | [Speculative Decode Verifier](Speculative%20Decode%20Verifier/) | V | LLM and Inference | 2026-09-18 | Replays speculative decoding traces to verify accept/reject sampling, residual math and KV cache rollback |
 | [Stable Code Chunk Planner](Stable%20Code%20Chunk%20Planner/) | Java | LLM and Inference | 2026-04-22 | Deterministic Java CLI that chunks a repo at declaration boundaries and emits an NDJSON manifest with stable IDs |
 | [Stable HTML Change Detector](Stable%20HTML%20Change%20Detector/) | TypeScript | Streaming and Parsing | 2026-04-27 | Fingerprints semantic HTML blocks so page monitors alert on real content changes, not framework churn |
