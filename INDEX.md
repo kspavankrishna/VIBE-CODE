@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 257  |  **Source files:** 343  |  **Languages used:** 50 of 50  |  **Lines of code:** 238,990  |  **Span:** 2026-04-03 to 2026-12-30
+**Entries:** 258  |  **Source files:** 345  |  **Languages used:** 50 of 50  |  **Lines of code:** 240,141  |  **Span:** 2026-04-03 to 2026-12-31
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -46,7 +46,7 @@ Canonical order. A language at zero is next in line.
 | 19 | Haskell | .hs | 7 |
 | 20 | OCaml | .ml | 7 |
 | 21 | C | .c | 7 |
-| 22 | R | .R | 4 |
+| 22 | R | .R | 5 |
 | 23 | Julia | .jl | 6 |
 | 24 | Nix | .nix | 4 |
 | 25 | Erlang | .erl | 4 |
@@ -86,7 +86,7 @@ Canonical order. A language at zero is next in line.
 | Streaming and Parsing | 24 |
 | Infra and DevOps | 62 |
 | Security and Supply Chain | 35 |
-| Evals and Experiments | 13 |
+| Evals and Experiments | 14 |
 | Data and Vector | 15 |
 | Edge and Carbon | 12 |
 
@@ -222,6 +222,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Jenkins Pipeline Hazard Auditor](Jenkins%20Pipeline%20Hazard%20Auditor/) | Groovy | Security and Supply Chain | 2026-11-15 | Parses Jenkinsfiles with the Groovy AST to catch secret leaks, shell injection, CPS traps and hung builds |
 | [Kube Context Guard](Kube%20Context%20Guard/) | Bash | Infra and DevOps | 2026-04-22 | You have credentials for six clusters and your shell remembers only one context |
 | [LLM Chat Turn Machine](LLM%20Chat%20Turn%20Machine/) | Elm | Streaming and Parsing | 2026-09-30 | Pure Elm state machine for streaming chat turns: resume, dedupe, reorder, stall and tool call safety |
+| [LLM Judge Debiaser](LLM%20Judge%20Debiaser/) | R | Evals and Experiments | 2026-12-31 | Corrects biased LLM judge scores with a few human labels and gives valid intervals for system comparisons |
 | [LLM Network Cost Sentinel](LLM%20Network%20Cost%20Sentinel/) | Objective-C | Cost and Quota | 2026-09-23 | Swizzles NSURLSession so every LLM API call from an iOS or macOS app is metered, priced and can be blocked |
 | [LLM Spend Velocity Governor](LLM%20Spend%20Velocity%20Governor/) | Ruby | Cost and Quota | 2026-09-07 | A single tenant's runaway agent loop can burn a month of LLM budget in ten minutes, and most Ruby backends |
 | [LLM Stream Fanout Hub](LLM%20Stream%20Fanout%20Hub/) | Gleam | Streaming and Parsing | 2026-09-15 | OTP actor hub that fans one LLM stream out to many subscribers, each with its own bounded, replayable queue |
