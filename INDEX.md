@@ -2,7 +2,7 @@
 
 Every entry in this repository. One folder per idea. Each folder holds the source file and a README explaining what the code solves, why it exists and how it works.
 
-**Entries:** 258  |  **Source files:** 345  |  **Languages used:** 50 of 50  |  **Lines of code:** 240,141  |  **Span:** 2026-04-03 to 2026-12-31
+**Entries:** 259  |  **Source files:** 348  |  **Languages used:** 50 of 50  |  **Lines of code:** 241,708  |  **Span:** 2026-04-03 to 2027-01-01
 
 This file is the register the daily routine reads. It tallies the Language column, picks whichever language has the fewest entries and writes the next one in that language. Ties break in the canonical order below, so languages sitting at zero get filled first and the spread keeps evening out. Do not delete this file.
 
@@ -48,7 +48,7 @@ Canonical order. A language at zero is next in line.
 | 21 | C | .c | 7 |
 | 22 | R | .R | 5 |
 | 23 | Julia | .jl | 6 |
-| 24 | Nix | .nix | 4 |
+| 24 | Nix | .nix | 5 |
 | 25 | Erlang | .erl | 4 |
 | 26 | Clojure | .clj | 4 |
 | 27 | F# | .fs | 4 |
@@ -84,7 +84,7 @@ Canonical order. A language at zero is next in line.
 | LLM and Inference | 30 |
 | Cost and Quota | 24 |
 | Streaming and Parsing | 24 |
-| Infra and DevOps | 62 |
+| Infra and DevOps | 63 |
 | Security and Supply Chain | 35 |
 | Evals and Experiments | 14 |
 | Data and Vector | 15 |
@@ -321,6 +321,7 @@ Sorted alphabetically. The routine appends new rows here and keeps this order.
 | [Structured JSON Stream Decoder](Structured%20JSON%20Stream%20Decoder/) | Dart | Streaming and Parsing | 2026-04-14 | Dart incremental JSON decoder that extracts complete, verified JSON documents from streamed LLM text over SSE or WebSockets |
 | [Structured Output Drift Gate](Structured%20Output%20Drift%20Gate/) | Java | Streaming and Parsing | 2026-05-20 | The same prompt, run twice against the same model, returns JSON that is subtly different: a key vanishes, a |
 | [Sudoers Escalation Path Auditor](Sudoers%20Escalation%20Path%20Auditor/) | Perl | Security and Supply Chain | 2026-12-12 | Parses a full sudoers tree and finds pager escapes, writable scripts, env leaks and multi hop paths to root |
+| [Switch Impact Planner](Switch%20Impact%20Planner/) | Nix | Infra and DevOps | 2027-01-01 | Predicts which services a NixOS switch restarts, strands or silently skips and gates the deploy in CI |
 | [Systemd Unit Hardening Auditor](Systemd%20Unit%20Hardening%20Auditor/) | Tcl | Infra and DevOps | 2026-10-30 | Scores systemd units from disk with drop ins merged, flags dead sandbox settings and gates CI on a baseline |
 | [Tenant GPU Lease Planner](Tenant%20GPU%20Lease%20Planner/) | Go | Infra and DevOps | 2026-06-02 | Deciding how many GPUs each inference tenant needs is usually a spreadsheet guess |
 | [Tenant Inference Queue Planner](Tenant%20Inference%20Queue%20Planner/) | Dart | Cost and Quota | 2026-06-14 | An LLM gateway that dispatches first and explains later will blow a tenant's token quota, miss a deadline and |
